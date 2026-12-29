@@ -1,0 +1,87 @@
+entry	routine	regular	rollover
+$01DC	clock_tick(b)	69684	63002
+$0221	timers_run(b)	69684	63002
+$0267	coin_inputs(b)	69518	62999
+$02AD	coin_meter(b)	69518	62999
+$02FD	hud_blink(b)	69518	62999
+$039D	cutscene1_positions(b)	69518	62999
+$03C8	game_mode_step(b)	69684	63002
+$0413	attract_step(b)	6309	105
+$0506	chase_lane(b)	8	5
+$05A5	reverse_pac(b)	520	1
+$05E5	press_start(b)	3965	204
+$06BE	level_step(b)	62435	62689
+$070E	load_difficulty(b, param)	78	512
+$08EB	play_frame(b)	49259	74
+$0AC3	flash_ghosts(b)	49259	74
+$0BD6	color_eyes(b)	49777	74
+$0C0D	flash_power_pills(b)	49777	74
+$0C42	move_in_house(b)	49259	74
+$0E23	ghost_anim_tick(b)	52411	2145
+$0E36	reversal_timer(b)	49259	74
+$0E6C	siren_update(b)	49259	74
+$0EAD	release_fruit(b)	49259	74
+$1000	clear_fruit(b)	15	0
+$1004	clear_fruit_pos(b)	22	0
+$100B	erase_fruit_score(b)	7	0
+$1017	play_pass(b)	99554	148
+$1066	mark_eaten_ghost(b)	88139	148
+$1094	return_eyes(b, ACT_RED)	88139	148
+$109E	return_eyes(b, ACT_PINK)	88139	148
+$10A8	return_eyes(b, ACT_BLUE)	88139	148
+$10B4	return_eyes(b, ACT_ORANGE)	88139	148
+$1235	show_eaten_ghost(b)	8067	0
+$1291	pac_death(b)	99554	148
+$1376	fright_countdown(b)	79384	148
+$13DD	release_idle_ghost(b)	49259	74
+$141F	sprites_cocktail(b)	69518	62999
+$1490	sprites_upright(b)	69518	62999
+$15E6	cutscene1_sprites(b)	69518	62999
+$162D	cutscene2_sprites(b)	69518	62999
+$1652	cutscene3_sprites(b)	69518	62999
+$171D	tile_collision(b)	80072	148
+$1789	pixel_collision(b)	80072	148
+$1806	move_pac(b)	84612	3974
+$1A6A	start_fright(b)	1985	7
+$1A70	frighten_ghosts(b)	33	1
+$1B08	count_house_pill(b)	1985	7
+$1B36	move_ghost(b, ACT_RED)	85198	4244
+$1C4B	move_ghost(b, ACT_PINK)	79976	148
+$1D22	move_ghost(b, ACT_BLUE)	79976	148
+$1DF9	move_ghost(b, ACT_ORANGE)	79976	148
+$20D7	update_elroy(b)	78756	3814
+$2108	intermission_step(b, 1)	1220	610
+$219E	intermission_step(b, 2)	511	511
+$2297	intermission_step(b, 3)	1479	1479
+$23ED	clear_screen(b, param)	111	516
+$240D	clear_colors(b)	42	258
+$2419	draw_maze(b)	52	256
+$2448	draw_pills(b)	52	256
+$2487	pill_bitmap(b)	25	0
+$24C9	reset_pills(b)	41	258
+$24D7	maze_colors(b, param)	270	2307
+$253D	place_actors(b, param)	97	514
+$2675	clear_actor_positions(b)	51	3
+$268B	house_timer(b, param)	78	512
+$2698	demo_mode(b)	9	1
+$26A2	clear_actors(b)	78	512
+$26B2	draw_bonus_digits(b)	6	1
+$26D0	read_dip_switches(b)	9	1
+$2730	aim_red(b)	3728	201
+$276C	aim_pink(b)	2980	0
+$27A9	aim_blue(b)	1984	0
+$27F1	aim_orange(b)	1380	0
+$283B	flee_red(b)	1018	26
+$2865	flee_pink(b)	985	0
+$288F	flee_blue(b)	963	0
+$28B9	flee_orange(b)	692	0
+$28E3	demo_steer(b)	637	237
+$2A35	erase_pills(b)	89	767
+$2A5A	add_score(b, param)	2062	7
+$2AE0	draw_scores(b)	16	2
+$2B6A	draw_lives_row(b)	66	258
+$2BA1	show_credits(b)	9331	175
+$2BEA	draw_fruit_row(b)	85	513
+$2C5E	draw_message(b, param)	16807	769
+$2CC1	sound_songs(b)	69684	63002
+$2D0C	sound_effects(b)	69684	63002

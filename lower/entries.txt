@@ -1,0 +1,245 @@
+# C unit, function, optional Merlin symbol. Increasing cumulative stages.
+
+game rom8
+game rom16
+game fill_bytes
+game bcd_add
+
+rng rom_random
+actor dir_step
+actor coord_add
+actor coord_eq
+actor coord_word
+actor word_coord
+actor pos_to_tile
+actor tile_cell
+actor tile_at
+actor color_at
+actor is_wall
+actor tunnel_wrap
+actor speed_tick
+
+task next_slot
+task queue_task
+task take_task
+
+siren siren_update
+coin pressed
+coin add_coin
+coin coin_meter
+coin coin_inputs
+
+clock clock_tick
+clock advance_level_state
+clock advance_play_state
+clock advance_attract_state
+clock advance_eaten_ghost_anim
+clock advance_cutscene1
+clock advance_cutscene2
+clock advance_cutscene3
+clock clear_ready
+clock queue_timed
+fruit clear_fruit_pos
+fruit clear_fruit
+fruit erase_fruit_score
+fruit release_fruit
+clock timers_run
+
+draw draw_block
+draw draw_icon
+draw draw_fruit_row
+draw draw_message
+difficulty update_elroy
+difficulty load_difficulty
+hud put_text
+hud draw_1up
+hud draw_2up
+hud clear_label
+hud update_lamps
+hud hud_blink
+score player_score
+score draw_digit
+score draw_score
+score draw_player_score
+score draw_lives
+score award_life
+score add_score
+score draw_lives_row
+score draw_bonus_digits
+score read_dip_switches
+score draw_scores
+score show_credits
+
+maze flash_power_pills
+maze pill_bitmap pill_bitmap_task
+maze reset_pills
+maze draw_pills
+maze erase_pills
+maze clear_colors
+maze clear_screen
+maze draw_maze
+maze maze_colors
+maze demo_mode
+maze clear_actors
+maze house_timer
+maze set_coord
+maze place_actors
+
+target distance2
+target best_dir
+target random_dir
+target scattering
+target set_heading
+target aim
+target aim_red
+target aim_pink
+target aim_blue
+target aim_orange
+target flee
+target flee_red
+target flee_pink
+target flee_blue
+target flee_orange
+target demo_steer
+
+fright color_eyes
+fright frighten_ghosts
+fright start_fright
+fright fright_countdown
+fright flash_ghosts
+fright ghost_hit
+fright tile_collision
+fright pixel_collision
+fright show_eaten_ghost
+
+ghost reverse_ghost
+ghost check_reversal
+ghost ghost_step
+ghost move_ghost
+ghost move_ghosts
+ghost eyes_step
+ghost park_eyes
+ghost return_eyes
+ghost return_all_eyes
+ghost mark_eaten_ghost
+ghost climb_out
+ghost bob_in_house
+ghost slide_to_center
+ghost move_in_house
+ghost release_by_pills
+ghost count_house_pill
+ghost release_idle_ghost
+ghost ghost_anim_tick
+ghost reversal_timer
+
+pac centered
+pac wall_ahead
+pac check_fruit
+pac eat_pill
+pac arrive
+pac pac_step
+pac adopt_step
+pac try_turn
+pac request_turn
+pac turn_in_tunnel
+pac demo_move
+pac steer
+pac move_pac
+pac clear_actor_positions
+pac pac_death
+play play_pass
+play play_frame
+
+sound swap_nibbles
+sound silence sn_silence
+sound fade sn_fade
+sound envelope sn_envelope
+sound set_freq sn_set_freq
+sound set_shifted_freq sn_shift
+sound song_freq sn_song_freq
+sound play_note sn_play
+sound song_byte sn_byte
+sound run_song sn_run
+sound top_bit sn_top
+sound song_channel sn_song
+sound effect_freq sn_sweep
+sound load_effect sn_load
+sound effect_channel sn_effect
+sound sound_effects
+sound sound_songs
+
+start spend_credit
+start draw_prompt
+start begin_game
+start wait_start
+start set_up_game
+start start_play
+start press_start
+
+cutscene hide_pac_at_edge
+cutscene cutscene2_sprites
+cutscene cutscene1_positions
+cutscene cutscene3_sprites
+cutscene cutscene1_sprites
+sprite p2_cocktail
+sprite slot_pos
+sprite place_upright
+sprite place_cocktail
+sprite face_pac
+sprite flip_pac
+sprite ghost_frames
+sprite choose_codes
+sprite sprites_upright
+sprite sprites_cocktail
+
+mode flip_for_player
+mode wait_level_state
+mode swap_players
+mode prepare_players
+mode opening
+mode playing
+mode life_lost
+mode next_turn
+mode game_over
+mode get_ready
+mode board_clear
+mode flash_maze
+mode clear_board
+mode next_board
+mode power_on
+
+attract draw_portrait
+attract show_line
+attract introduce
+attract chase_lane
+attract set_chase
+attract reverse_pac
+attract chase
+
+cutscene run_pac
+cutscene chase
+cutscene release_blinky
+cutscene end_chase
+cutscene giant_pac
+cutscene nail
+cutscene torn_sheet
+cutscene bare_ghost
+cutscene intermission_step
+
+mode intermission
+mode level_step
+attract attract_step
+mode attract
+mode game_mode_step
+
+vblank copy_out
+vblank wave_select
+vblank rotate_flips
+vblank swap_slots
+vblank send_sprites
+vblank vblank
+
+sched game_reset
+sched game_start
+sched run_next_task
+sched game_tick

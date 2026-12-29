@@ -1,0 +1,17 @@
+# Local builds, recordings, and arcade ROM inputs
+/build/
+/corpus/
+/pacman/
+/pacman.zip
+# Unedited Cubeman download. src/pacman.asm is the maintained source.
+/pacman.lst
+*.2mg
+!/assets/template.2mg
+
+# Tool and editor files
+__pycache__/
+*.py[cod]
+*.o
+*.dSYM/
+.DS_Store
+._*

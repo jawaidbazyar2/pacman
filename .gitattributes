@@ -1,0 +1,5 @@
+*.2mg binary
+*.ppm binary
+*.webp binary
+*.png binary
+lift/third_party/** linguist-vendored

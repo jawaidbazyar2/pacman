@@ -1,0 +1,338 @@
+0000 reset and select the IM 2 vector page
+0008 fill B bytes at HL with A, B = 0 fills 256
+000c shared return for empty task and state handlers
+000d difficulty table trampoline
+0010 look up byte HL[A], returning it in A
+0018 fetch word HL[B] into HL through the byte lookup
+0020 dispatch through the inline word table indexed by A
+0028 take two inline task bytes and advance the return address
+0030 set up the sixteen timed task slots
+0038 disable interrupts and spin until watchdog reset
+0042 append a task byte and a parameter to the task list
+0051 find a free timer, copy three inline bytes and continue after them
+0065 convert a tile position to a screen address
+008d one vertical blank
+01dc advance the sound counters and the frame timers
+0221 count down the timed tasks
+022a test the next timer against this tick's clock limit changes
+025b restore the timer walk after a scheduled call
+025d move to the next three-byte timer
+0263 timed task 6, erase READY
+0267 sample the coin and service switches
+02ad debounce the coin counter into credits
+02df turn inserted coins into credits
+02fd blink the start lamps and the 1UP / 2UP labels
+0369 draw "1UP"
+0376 draw "2UP"
+0383 clear "1UP"
+0390 clear "2UP"
+039d big-pac positions during the first cutscene
+03c8 one step of the game mode
+03d4 power-on subroutine
+03dc the eight power-on tasks
+03fe attract, until a credit moves the game to press-start
+0413 dispatch the attract sequence
+045f queue the opening title and color tasks
+0471 attract state 2
+047f attract state 4
+0485 attract state 6
+048b attract state 8
+0499 attract state 10
+049f attract state 12
+04a5 attract state 14
+04b3 attract state 16
+04b9 attract state 18
+04bf attract state 20
+04cd attract state 22
+04d3 attract state 24
+04d8 attract state 26
+04e0 attract state 28
+0506 paint the invisible side columns
+051c attract state 30
+0524 check the attract sequence position
+052c advance the attract chase
+054b attract state 31
+0556 attract state 32
+0561 attract state 33
+056c attract state 34
+057c one level-state step from the demo start
+0580 apply the ghost name selection before queuing text
+0585 queue the marquee text task and advance the subroutine
+058e advance the attract subroutine
+0593 schedule attract text with a short delay
+05a5 reverse the demo direction on request
+05bf draw one stationary ghost
+05e5 press-start dispatcher
+05f3 set up the start screen
+061b test start buttons and account for credits
+0674 initialize the selected players
+06a3 advance the play subroutine
+06a8 enter the level state machine
+06be one step of the level state
+070e load this board's difficulty row
+0814 copy the speed-pattern rows into work RAM
+083a copy three difficulty bytes to the ghost leave-home limits
+0879 clear the player record and copy the difficulty block
+0894 advance the level subroutine
+0899 opening tasks, or skip them when this is the demo
+08cd one frame of play, or the rack-test skip
+08eb one frame of play after the level is known to be unfinished
+090d a life was just lost
+0940 game over, or hand the board to the other player
+0972 the demo is over
+0988 draw the board and show READY or GAME OVER
+09d2 start the maze part of the demo
+09d8 pause at the end of a board and silence two channels
+09e8 flash with color parameter 2
+09ea one maze-color flash and a short wait
+09fe flash with color parameter 0
+0a02 level state 18
+0a04 level state 20
+0a06 level state 22
+0a08 level state 24
+0a0a level state 26
+0a0c level state 28
+0a0e clear the finished board and wait
+0a2c silence the effects and run the cutscene for this level
+0a44 choose an intermission by board number
+0a6f skip the cutscene
+0a7c advance to the next board
+0aa0 the level-state jump to the READY setup
+0aa3 the level-state jump back to the demo maze
+0aa6 swap the two players' level records
+0ac3 flash edible ghosts and tick the color counter
+0bd6 paint ghost colors while they are eyes
+0c0d flash the power pellets
+0c42 move ghosts that are still inside the house
+0e23 advance the ghost animation every eighth call
+0e36 reverse the ghosts when the orientation timer matches
+0e6c pick the chase siren from the number of dots eaten
+0ead advance or release the fruit
+1000 clear the fruit position and value
+1004 clear the fruit position
+100b timed task 5
+1017 one pass of the playfield while a life is in progress
+1066 mark the ghost that is being eaten
+1094 red ghost: alive returns, dead walks, door enters the house
+109e pink ghost state
+10a8 blue ghost state
+10b4 orange ghost state
+10c0 red ghost state 1
+10d2 red ghost state 2
+1101 update the returning ghost sound
+1118 pink ghost state 1
+112a pink ghost state 2
+115c blue ghost state 1
+116e blue ghost state 2
+118f blue ghost state 3
+11c9 orange ghost state 1
+11db orange ghost state 2
+11fc orange ghost state 3
+1235 show the points sprite for an eaten ghost, or turn it to eyes
+123f run the ghost points display
+1272 advance the eaten-ghost animation
+1277 finish the eaten ghost transition
+1291 play Pac-Man's death, one animation state per call
+12b7 count down before the death animation
+12cb start the death animation
+12d6 common death sprite timing
+12f9 death animation state 6
+1306 death animation state 7
+130e death animation state 8
+1316 death animation state 9
+131e death animation state 10
+1326 death animation state 11
+132e death animation state 12
+1336 death animation state 13
+133e death animation state 14
+1346 death animation state 15
+1353 finish the death sequence
+1376 count down the power-pill fright timer
+13dd release a ghost that has waited in the house
+141f cocktail player 2 sprite positions, then the tiles
+1490 upright sprite positions, then the tiles
+14fe select the player sprite for the current orientation
+151c apply cocktail orientation to the player sprite
+154b select the ghost animation phase
+15b4 finish sprite selection for the current scene
+15e6 big-pac sprite tiles during the first cutscene
+162d second-cutscene sprite tweak
+1652 third-cutscene sprite tweak
+168c the direction table's jump to the right-facing tiles
+16b1 the direction table's jump to the down-facing tiles
+16d6 load Pac-Man's X, then the left-facing tiles
+16f7 load Pac-Man's Y, then the up-facing tiles
+171d tile collision between Pac and a ghost
+1763 handle a collision with a ghost
+1789 sprite collision with an edible ghost
+1806 move Pac-Man one step when her speed pattern says to
+18e4 update the player position after steering
+1950 advance the player in the selected direction
+1985 check the current tile for a dot or energizer
+1a19 handle a blocked turn or wall
+1a6a start the power-pill fright timer after an energizer
+1a70 set the ghost reversal flags
+1ac9 request a left turn
+1ad9 request a right turn
+1ae8 request an upward turn
+1af8 request a downward turn
+1b08 count pills toward the next ghost leaving home
+1b36 move the red ghost if it is out and alive
+1bd8 advance the red ghost one step
+1c4b move the pink ghost when its substate is exactly 1
+1caf advance the pink ghost one step
+1d22 move the blue ghost when its substate is exactly 1
+1d86 advance the blue ghost one step
+1df9 move the orange ghost when its substate is exactly 1
+1e5d advance the orange ghost one step
+1ed0 wrap a tile X through the side tunnel
+1efe reverse red when its reverse flag is set
+1f25 reverse pink when its reverse flag is set
+1f2e reverse the pink ghost
+1f4c reverse blue when its reverse flag is set
+1f55 reverse the blue ghost
+1f73 reverse orange when its reverse flag is set
+1f7c reverse the orange ghost
+2000 add a two-byte offset to a sprite position
+200f read the tile at a sprite-relative position
+2018 convert a sprite position to a tile position
+202d calculate the screen offset from a tile coordinate
+2052 turn a tile position into a color-screen address
+205a set a ghost's tunnel slowdown flag from the color map
+2069 release the pink ghost from the house
+2086 send the pink ghost out of the house
+208c release the blue ghost from the house
+20a9 send the blue ghost out of the house
+20af release the orange ghost, or clear the post-death counters
+20d1 send the orange ghost out of the house
+20d7 raise the cruise-elroy flags once enough dots are gone
+2108 the intermission table's jump to cutscene 1
+211a first intermission state 0
+212b advance the first cutscene
+2130 continue the intermission
+2136 continue an intermission movement phase
+2140 first intermission state 1
+214b first intermission state 2
+2170 first intermission state 4
+217b first intermission state 5
+2186 first intermission state 6
+219e load the second-cutscene state, then start the act
+21c2 second intermission state 0
+21e1 second intermission state 2
+21f0 advance the second cutscene
+21f5 second intermission state 3
+220c second intermission state 4
+221e second intermission state 5
+2237 shared second intermission transition
+2244 second intermission state 6
+225d second intermission state 7
+226a second intermission state 9
+2286 second intermission state 11
+228d second intermission state 13
+2297 load the third-cutscene state, then start the act
+22a7 third intermission state 0
+22b9 advance the third cutscene
+22be third intermission state 1
+22dd third intermission state 3
+22e4 shared third intermission transition
+22f5 third intermission state 4
+22fe third intermission state 5
+230b initialize the display, enable IM 2 and wait for self-test
+234b clear work RAM and devices, then initialize the task queue
+238d dequeue a task, or park after interrupt work with HL at the head
+23e8 advance the level-state byte
+23ed clear the screen or only the maze
+23f3 clear the full screen
+2400 clear the playfield
+240d clear color RAM
+2419 draw the maze
+2448 draw this maze's pellets
+2487 build the pellet bitmap for this maze
+24c9 fill the pellet bitmap with "present"
+24d7 color the maze
+253d place Pac-Man and the ghosts for a board
+2675 clear the fruit, Pac-Man, and the four ghosts
+267e store HL into the four ghost positions
+268b reset the ghost-house timer
+2698 select demo mode
+26a2 clear the actor block
+26b2 draw the bonus-life digits
+26d0 read the DIP switches into the game settings
+2730 red ghost chase or scatter
+276c pink ghost chase or scatter
+27a9 blue ghost chase or scatter
+27f1 orange ghost chase or scatter
+283b red ghost while a power pill is active
+2865 pink ghost while a power pill is active
+288f blue ghost while a power pill is active
+28b9 orange ghost while a power pill is active
+28e3 demo steering for Pac-Man
+291e pick a random open direction for a ghost
+2966 choose the direction that gets closest to a target tile
+29ea squared distance between Pac and one ghost
+2a12 square A into HL
+2a23 next byte from the ROM random stream
+2a35 blank pellets out of the maze
+2a5a add a table score and check the high score
+2aaf draw the current player's score
+2abe draw three score bytes as six digits
+2ace draw one score digit and step left
+2ae0 print HIGH SCORE and both score fields
+2b0b point HL at the current player's score
+2b33 award one extra life, once
+2b4a draw the remaining lives
+2b6a color the bottom rows and draw the extra lives
+2b7e paint a 2x2 block with the blank tile
+2b80 paint a 2x2 block with one tile code
+2b8f paint the four parts of a fruit or an extra life
+2ba1 draw the credit counter or FREE PLAY
+2bcd fill a rectangle using inline address, value, width and height
+2bea draw the fruit row for this level
+2bfd draw and pad the seven fruit slots
+2c2e select the last seven fruit icons
+2c44 convert a binary byte to packed decimal
+2c5e draw or erase one message from the text table
+2cc1 update the three sound sequence channels
+2d0c effects for all three voices
+2d44 one wave channel
+2d6c fetch the next sequence pointer
+2d72 read a sequence byte and dispatch control codes
+2da5 update note duration and frequency
+2dd7 scale the wave's base frequency and return the volume in A
+2dee one effect channel
+2df4 silence the voice when its current bit is set
+2e1b advance an active sound effect
+2ee4 scale the effect frequency
+2ee8 unpack the frequency into four voice registers and choose an envelope
+2f22 read the voice volume
+2f26 decay every frame
+2f2b decay every other frame
+2f30 check the selected envelope interval
+2f34 decrease volume until zero
+2f3c decay every four frames
+2f43 decay every eight frames
+2f4a volume envelope state 5
+2f4b volume envelope state 6
+2f4c volume envelope state 7
+2f4d volume envelope state 8
+2f4e volume envelope state 9
+2f4f volume envelope state 10
+2f50 volume envelope state 11
+2f51 volume envelope state 12
+2f52 volume envelope state 13
+2f53 volume envelope state 14
+2f54 volume envelope state 15
+2f55 redirect the sequence pointer
+2f65 select the voice waveform
+2f77 set the sequence timing parameter
+2f89 set the voice volume
+2f9b select the volume envelope
+2fad terminate the current sequence
+3000 power-on self-test
+3042 test alternating RAM patterns using the ROM stack table
+30bd display the diagnostic result
+3174 leave startup tests and install the game interrupt vector
+3188 read switches on the service screen
+324a run the display and joystick tests
+32ed pause used by the crosshatch and the Namco egg
+3af4 draw the diagnostic pattern from a delta table
